@@ -1,6 +1,6 @@
-package com.javatechie.repository;
+package com.point.repository;
 
-import com.javatechie.model.Task;
+import com.point.model.Task;
 import org.springframework.data.mongodb.repository.MongoRepository;
 import org.springframework.data.mongodb.repository.Query;
 

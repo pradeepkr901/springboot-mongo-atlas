@@ -1,0 +1,13 @@
+### GET request to example server
+PUT http://localhost:9091/tasks
+Content-Type: application/json
+
+{
+  "taskId": "c2c1d74f",
+  "description": "Implement OAuth",
+  "severity": 3,
+  "assignee": "Pramod",
+  "storyPoint": 3
+}
+
+###

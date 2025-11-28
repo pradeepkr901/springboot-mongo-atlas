@@ -1,0 +1,5 @@
+spring:
+  data:
+    mongodb:
+      uri : mongodb+srv://admin:admin@javetechie.h33o0rj.mongodb.net/?appName=javetechie
+      database : Task

@@ -1,0 +1,11 @@
+### GET request to example server
+POST http://localhost:9091/tasks
+Content-Type: application/json
+
+{
+  "description": "Implement JWT",
+  "severity": 3,
+  "assignee": "Prashant",
+  "storyPoint": 3
+}
+###

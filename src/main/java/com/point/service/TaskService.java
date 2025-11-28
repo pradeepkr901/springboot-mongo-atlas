@@ -1,7 +1,7 @@
-package com.javatechie.service;
+package com.point.service;
 
-import com.javatechie.model.Task;
-import com.javatechie.repository.TaskRepository;
+import com.point.model.Task;
+import com.point.repository.TaskRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
